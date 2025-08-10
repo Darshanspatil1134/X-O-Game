@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f0f0;
+  transition: background-color 0.3s;
+}
+
+body.dark {
+  background-color: #121212;
+  color: #eee;
+}
+
+.app-container {
+  text-align: center;
+  margin-top: 40px;
+  transition: all 0.3s;
+}
+
+h1 {
+  margin-bottom: 15px;
+}
+
+.toggle-btn {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.toggle-btn:hover {
+  background-color: #45a049;
+}
+
+.status {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.board-row {
+  display: flex;
+  justify-content: center;
+}
+
+.square {
+  width: 70px;
+  height: 70px;
+  font-size: 26px;
+  font-weight: bold;
+  margin: 3px;
+  background-color: #fff;
+  border: 2px solid #555;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.3s;
+}
+
+.square:hover {
+  background-color: #eee;
+  transform: scale(1.1);
+}
+
+.dark .square {
+  background-color: #333;
+  color: #fff;
+  border: 2px solid #888;
+}
+
+button {
+  cursor: pointer;
+}
